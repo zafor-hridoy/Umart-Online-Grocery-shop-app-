@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "866372000510",
+    "project_id": "u-mart-ac4e1",
+    "storage_bucket": "u-mart-ac4e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866372000510:android:359f6314b37b693c0063af",
+        "android_client_info": {
+          "package_name": "com.example.admin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAG8Uf4jF2vdxMFtZ5lgAx8Rs3Pcws-iY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
